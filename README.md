@@ -1,6 +1,5 @@
 # Y1OO5B-Lrnng
 이곳은 프로그래밍 공부방이라능.
-- Spring Boot 실습도 올려야 함.
 - 리눅스 마스터도 여기서 준비하자.
 
 | HYUNDAI AI Insight Campus | 저장소 | 시작일 |
@@ -14,6 +13,7 @@
 | 7. AI 서비스 백엔드 개발 › 3-3 -2 authSession | [web-authentication](https://github.com/Y1OO5B-Lrnng/web-authentication) | 2026-12-02 |
 | 7. AI 서비스 백엔드 개발 › 3-3 -3 async | [concurrency-async](https://github.com/Y1OO5B-Lrnng/concurrency-async) | 2026-12-07 |
 | LLM 단원 (백엔드 이전) | [llm-langchain-apps](https://github.com/Y1OO5B-Lrnng/llm-langchain-apps) | 2026-10-07 |
+| 미니프로젝트 › Spring Boot 게시판 (Java, React, PostgreSQL) | [springboot-board](https://github.com/Y1OO5B-Lrnng/springboot-board) | 2026-11-30 |
 | 7. AI 서비스 백엔드 개발 › 3-3 -4~-6 fileUpload, caching, deploy | 웹프론트 수업 때 다룰 예정 | |
 
 ## 용어 계층도
