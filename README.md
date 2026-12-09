@@ -1,7 +1,7 @@
-# Y1OO5B-Lrnng ?
+# 우나나 야하 (여기는 어디 ?)
 
 
-> 이곳은 프로그래밍 공부방이라능.
+> 하야하 쁘리야하 (이곳은 프로그래밍 공부방이라능.)
 
 
 | HYUNDAI AI Insight Campus | Repository | Start Date |
