@@ -1,7 +1,7 @@
 # Y1OO5B-Lrnng ?
 
-이곳은 프로그래밍 공부방이라능.
-- (리눅스 마스터도 여기서 준비하자.)
+> 이곳은 프로그래밍 공부방이라능.
+> - (리눅스 마스터도 여기서 준비하자.)
 
 | HYUNDAI AI Insight Campus | Repository | Start Date |
 |---|---|---|
