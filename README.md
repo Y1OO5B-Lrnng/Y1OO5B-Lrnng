@@ -3,22 +3,22 @@
 이곳은 프로그래밍 공부방이라능.
 - (리눅스 마스터도 여기서 준비하자.)
 
-| | HYUNDAI AI Insight Campus | Repository | Start Date |
-|---|---|---|---|
-| 7. AI 서비스 백엔드 개발 | 3-3 -4~-6 fileUpload, caching, deploy | (웹프론트 수업 때 다룰 예정) | |
-| | 3-3 -3 async | [concurrency-async](https://github.com/Y1OO5B-Lrnng/concurrency-async) | 2026-12-07 |
-| | 3-3 -2 authSession | [web-authentication](https://github.com/Y1OO5B-Lrnng/web-authentication) | 2026-12-02 |
-| | 3-3 -1 databaseORM | [orm-sqlalchemy](https://github.com/Y1OO5B-Lrnng/orm-sqlalchemy) | 2026-12-01 |
-| | 3-2 FastAPI_FullStack | [fastapi-mysql-crud](https://github.com/Y1OO5B-Lrnng/fastapi-mysql-crud) | 2026-11-30 |
-| | 2 FastAPI_Intro + 3-1 FastAPI_Basic | [fastapi-basics](https://github.com/Y1OO5B-Lrnng/fastapi-basics) | 2026-11-25 |
-| | 1-3 TCPServer | [socket-programming](https://github.com/Y1OO5B-Lrnng/socket-programming) | 2026-11-23 |
-| | 1-2 Network | [socket-programming › 네트워크 기초](https://github.com/Y1OO5B-Lrnng/socket-programming#네트워크-기초-1-2-network) | 2026-11-20 |
-| | 1-1 OOP | [python-oop](https://github.com/Y1OO5B-Lrnng/python-oop) | 2026-11-16 |
+| HYUNDAI AI Insight Campus | Repository | Start Date |
+|---|---|---|
+| 7-3-3 -4~-6 fileUpload, caching, deploy | (추후 다룰 예정) | |
+| 7-3-3 -3 async | [concurrency-async](https://github.com/Y1OO5B-Lrnng/concurrency-async) | 2026-12-07 |
+| 7-3-3 -2 authSession | [web-authentication](https://github.com/Y1OO5B-Lrnng/web-authentication) | 2026-12-02 |
+| 7-3-3 -1 databaseORM | [orm-sqlalchemy](https://github.com/Y1OO5B-Lrnng/orm-sqlalchemy) | 2026-12-01 |
+| 7-3-2 FastAPI_FullStack | [fastapi-mysql-crud](https://github.com/Y1OO5B-Lrnng/fastapi-mysql-crud) | 2026-11-30 |
+| 7-2 FastAPI_Intro + 3-1 FastAPI_Basic | [fastapi-basics](https://github.com/Y1OO5B-Lrnng/fastapi-basics) | 2026-11-25 |
+| 7-1-3 TCPServer | [socket-programming](https://github.com/Y1OO5B-Lrnng/socket-programming) | 2026-11-23 |
+| 7-1-2 Network | [socket-programming › 네트워크 기초](https://github.com/Y1OO5B-Lrnng/socket-programming#네트워크-기초-1-2-network) | 2026-11-20 |
+| 7-1-1 OOP | [python-oop](https://github.com/Y1OO5B-Lrnng/python-oop) | 2026-11-16 |
 | ~ 6. Multimodal & LLM AI 활용 | | [llm-langchain-apps](https://github.com/Y1OO5B-Lrnng/llm-langchain-apps) | 2026-10-07 |
 
 | JAVA의 봄이 불어온다 | Repository | Start Date |
 |---|---|---|
-| Spring Boot 게시판 (Java, React, PostgreSQL) | [springboot-board](https://github.com/Y1OO5B-Lrnng/springboot-board) | 2026-11-30 |
+| Spring Boot 게시판 | [springboot-board](https://github.com/Y1OO5B-Lrnng/springboot-board) | 2026-11-30 |
 
 ## 용어 계층도
 
