@@ -22,5 +22,6 @@
 |---|---|---|
 | 리눅스 마스터 | (추후 다룰 예정) | (내년에 시험 보자) |
 | 정보처리기사 | 아지금하기싫은데 | ... |
+| 로컬 LLM과 fine-tuning | [local-llm-lab](https://github.com/Y1OO5B-Lrnng/local-llm-lab) | 2026-12-11 (설계) |
 | JAVA의 봄이 불어온다 | [springboot-board](https://github.com/Y1OO5B-Lrnng/springboot-board) | 2026-11-30 (ing) |
 | [CS 용어 계층도](https://y1oo5b-lrnng.github.io/term-hierarchy/) | [term-hierarchy](https://github.com/Y1OO5B-Lrnng/term-hierarchy) | 2026-11-19 |
