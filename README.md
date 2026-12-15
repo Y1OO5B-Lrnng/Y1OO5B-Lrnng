@@ -5,7 +5,7 @@
 
 
 <table>
-  <tr><th width="230">Repository</th><th width="400">HYUNDAI AI Insight Campus</th><th width="170">Start Date</th></tr>
+  <tr><th width="300">Repository</th><th width="400">HYUNDAI AI Insight Campus</th><th width="200">Start Date</th></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/js-basics">js-basics</a></td><td>8-3~-4 DOM, Javascript</td><td>2026-12-14</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/html-css">html-css</a></td><td>8-1~-2 HTML, CSS</td><td>2026-12-09</td></tr>
   <tr><td>(...)</td><td>7-3-3 -4~-6 fileUpload, caching, deploy</td><td></td></tr>
@@ -20,7 +20,7 @@
 
 
 <table>
-  <tr><th width="230">Repository</th><th width="400">따로 혼자 어쩌구</th><th width="170">Start Date</th></tr>
+  <tr><th width="300">Repository</th><th width="400">따로 혼자 어쩌구</th><th width="200">Start Date</th></tr>
   <tr><td>(추후 다룰 예정)</td><td>리눅스 마스터</td><td>(27년에 시험 보자)</td></tr>
   <tr><td>(으앙하기싫다능)</td><td>정보처리기사</td><td>(27년에 취득하자)</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/socket-programming/tree/main/self1_remote_access">socket-programming › 원격 접속</a></td><td>다른 Wi-Fi의 맥북에 원격 접속 (Tailscale과 VNC)</td><td>2026-12-15</td></tr>
