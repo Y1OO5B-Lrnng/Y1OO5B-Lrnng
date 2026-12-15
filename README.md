@@ -24,6 +24,7 @@
   <tr><td>(추후 다룰 예정)</td><td>리눅스 마스터</td><td>(27년에 시험 보자)</td></tr>
   <tr><td>(으앙하기싫다능)</td><td>정보처리기사</td><td>(27년에 취득하자)</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/socket-programming/tree/main/self1_remote_access">socket-programming › 원격 접속</a></td><td>다른 Wi-Fi의 맥북에 원격 접속 (Tailscale과 VNC)</td><td>2026-12-15</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/html-css/tree/main/projects/03_resume">html-css › 03_resume</a></td><td>이력서 HTML을 배운 이론으로 다시 읽고 코드 줄이기 (화면과 PDF 그대로)</td><td>2026-12-14</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/local-llm-lab">local-llm-lab</a></td><td>로컬 LLM과 fine-tuning</td><td>2026-12-11 (설계)</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/term-hierarchy-fpv">term-hierarchy-fpv</a></td><td>용어 계층도 1인칭 보기</td><td>2026-12-11 (ing)</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/springboot-board">springboot-board</a></td><td>JAVA의 봄이 불어온다</td><td>2026-11-30 (ing)</td></tr>
