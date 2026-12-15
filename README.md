@@ -6,18 +6,18 @@
 
 <table>
   <tr><th width="300">Repository</th><th width="330">HYUNDAI AI Insight Campus</th><th width="170">Start Date</th></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/js-basics">js-basics</a></td><td>8. 웹 프론트엔드 › DOM, 자바스크립트</td><td>2026-12-14</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/html-css">html-css</a></td><td>8. 웹 프론트엔드 › HTML, CSS</td><td>2026-12-09</td></tr>
-  <tr><td>(추후 다룰 예정)</td><td>7-3-3 -4~-6 fileUpload, caching, deploy</td><td></td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/js-basics">js-basics</a></td><td>8-3~-4 DOM, Javascript</td><td>2026-12-14</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/html-css">html-css</a></td><td>8-1~-2 HTML, CSS</td><td>2026-12-09</td></tr>
+  <tr><td>(...)</td><td>7-3-3 -4~-6 fileUpload, caching, deploy</td><td></td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/concurrency-async">concurrency-async</a></td><td>7-3-3 -3 async</td><td>2026-12-07</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/web-authentication">web-authentication</a></td><td>7-3-3 -2 authSession</td><td>2026-12-02</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/orm-sqlalchemy">orm-sqlalchemy</a></td><td>7-3-3 -1 databaseORM</td><td>2026-12-01</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/fastapi-mysql-crud">fastapi-mysql-crud</a></td><td>7-3-2 FastAPI_FullStack</td><td>2026-11-30</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/fastapi-basics">fastapi-basics</a></td><td>7-2 FastAPI_Intro + 3-1 FastAPI_Basic</td><td>2026-11-25</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/fastapi-basics">fastapi-basics</a></td><td>7-2-1~-3-1 FastAPI_Intro, Basic</td><td>2026-11-25</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/socket-programming">socket-programming</a></td><td>7-1-3 TCPServer</td><td>2026-11-23</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/socket-programming#네트워크-기초-1-2-network">socket-programming › 네트워크 기초</a></td><td>7-1-2 Network</td><td>2026-11-20</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/python-oop">python-oop</a></td><td>7-1-1 OOP</td><td>2026-11-16</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/llm-langchain-apps">llm-langchain-apps</a></td><td>~ 6. Multimodal &amp; LLM AI 활용</td><td>2026-10-07</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/llm-langchain-apps">llm-langchain-apps</a></td><td>~ 6. Multimodal &amp; LLM AI utilize</td><td>2026-10-07</td></tr>
 </table>
 
 
