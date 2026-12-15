@@ -14,9 +14,7 @@
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/orm-sqlalchemy">orm-sqlalchemy</a></td><td>7-3-3 -1 databaseORM</td><td>2026-12-01</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/fastapi-mysql-crud">fastapi-mysql-crud</a></td><td>7-3-2 FastAPI_FullStack</td><td>2026-11-30</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/fastapi-basics">fastapi-basics</a></td><td>7-2-1~-3-1 FastAPI_Intro, Basic</td><td>2026-11-25</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/socket-programming">socket-programming</a></td><td>7-1-3 TCPServer</td><td>2026-11-23</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/socket-programming#네트워크-기초-1-2-network">socket-programming › 네트워크 기초</a></td><td>7-1-2 Network</td><td>2026-11-20</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/python-oop">python-oop</a></td><td>7-1-1 OOP</td><td>2026-11-16</td></tr>
+<tr><td><a href="https://github.com/Y1OO5B-Lrnng/socket-programming">socket-programming</a></td><td>7-1~-3 Networkbasics, TCPServer</td><td>2026-11-23</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/llm-langchain-apps">llm-langchain-apps</a></td><td>~ 6. Multimodal &amp; LLM AI utilize</td><td>2026-10-07</td></tr>
 </table>
 
