@@ -6,6 +6,7 @@
 
 <table>
   <tr><th width="300">Repository</th><th width="330">HYUNDAI AI Insight Campus</th><th width="170">Start Date</th></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/js-basics">js-basics</a></td><td>8. 웹 프론트엔드 › DOM, 자바스크립트</td><td>2026-12-14</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/html-css">html-css</a></td><td>8. 웹 프론트엔드 › HTML, CSS</td><td>2026-12-09</td></tr>
   <tr><td>(추후 다룰 예정)</td><td>7-3-3 -4~-6 fileUpload, caching, deploy</td><td></td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/concurrency-async">concurrency-async</a></td><td>7-3-3 -3 async</td><td>2026-12-07</td></tr>
