@@ -6,17 +6,17 @@
 
 <table>
   <tr><th width="300">Repository</th><th width="600">Key Concepts</th></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/js-basics">js-basics</a></td><td>Functions &amp; Callbacks, Objects, Array Methods, DOM Events, Async</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/html-css">html-css</a></td><td>Semantic Tags, Forms, Selectors, Box Model, Flexbox, Animation</td></tr>
-  <tr><td>(...)</td><td>File Upload, Caching, Deployment</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/concurrency-async">concurrency-async</a></td><td>Threads, Lock, GIL, Thread Pool, Producer-Consumer Queue, asyncio</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/web-authentication">web-authentication</a></td><td>Hashing, Basic Auth, JWT, Refresh Token, Session</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/orm-sqlalchemy">orm-sqlalchemy</a></td><td>SQLAlchemy Models, Session &amp; Commit, Dependency Injection, CRUD</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/fastapi-mysql-crud">fastapi-mysql-crud</a></td><td>PyMySQL, CRUD API Design, Layered Architecture, Templates &amp; Fetch UI</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/fastapi-basics">fastapi-basics</a></td><td>Routing, HTTP Methods, Pydantic Validation, Response Models</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/socket-programming">socket-programming</a></td><td>TCP &amp; UDP, Sockets, Protocol Design, Multi-Client Handling</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/python-oop">python-oop</a></td><td>Classes, Access Control, Composition (has-a), Inheritance, Polymorphism</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/llm-langchain-apps">llm-langchain-apps</a></td><td>Prompts, LCEL, Tool Calling, RAG, Multimodal RAG</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/js-basics">js-basics</a></td><td>- Functions &amp; Callbacks<br>- Objects<br>- Array Methods<br>- DOM Events<br>- Async</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/html-css">html-css</a></td><td>- Semantic Tags<br>- Forms<br>- Selectors<br>- Box Model<br>- Flexbox<br>- Animation</td></tr>
+  <tr><td>(...)</td><td>- File Upload<br>- Caching<br>- Deployment</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/concurrency-async">concurrency-async</a></td><td>- Threads<br>- Lock<br>- GIL<br>- Thread Pool<br>- Producer-Consumer Queue<br>- asyncio</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/web-authentication">web-authentication</a></td><td>- Hashing<br>- Basic Auth<br>- JWT<br>- Refresh Token<br>- Session</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/orm-sqlalchemy">orm-sqlalchemy</a></td><td>- SQLAlchemy Models<br>- Session &amp; Commit<br>- Dependency Injection<br>- CRUD</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/fastapi-mysql-crud">fastapi-mysql-crud</a></td><td>- PyMySQL<br>- CRUD API Design<br>- Layered Architecture<br>- Templates &amp; Fetch UI</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/fastapi-basics">fastapi-basics</a></td><td>- Routing<br>- HTTP Methods<br>- Pydantic Validation<br>- Response Models</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/socket-programming">socket-programming</a></td><td>- TCP &amp; UDP<br>- Sockets<br>- Protocol Design<br>- Multi-Client Handling</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/python-oop">python-oop</a></td><td>- Classes<br>- Access Control<br>- Composition (has-a)<br>- Inheritance<br>- Polymorphism</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/llm-langchain-apps">llm-langchain-apps</a></td><td>- Prompts<br>- LCEL<br>- Tool Calling<br>- RAG<br>- Multimodal RAG</td></tr>
 </table>
 
 
