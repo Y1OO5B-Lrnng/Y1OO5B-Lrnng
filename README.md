@@ -5,17 +5,18 @@
 
 
 <table>
-  <tr><th width="300">Repository</th><th width="400">Course</th><th width="200">Start Date</th></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/js-basics">js-basics</a></td><td>8-3~-4 DOM, Javascript</td><td>2026-12-14</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/html-css">html-css</a></td><td>8-1~-2 HTML, CSS</td><td>2026-12-09</td></tr>
-  <tr><td>(...)</td><td>7-3-3 -4~-6 fileUpload, caching, deploy</td><td></td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/concurrency-async">concurrency-async</a></td><td>7-3-3 -3 async</td><td>2026-12-07</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/web-authentication">web-authentication</a></td><td>7-3-3 -2 authSession</td><td>2026-12-02</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/orm-sqlalchemy">orm-sqlalchemy</a></td><td>7-3-3 -1 databaseORM</td><td>2026-12-01</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/fastapi-mysql-crud">fastapi-mysql-crud</a></td><td>7-3-2 FastAPI_FullStack</td><td>2026-11-30</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/fastapi-basics">fastapi-basics</a></td><td>7-2-1~-3-1 FastAPI_Intro, Basic</td><td>2026-11-25</td></tr>
-<tr><td><a href="https://github.com/Y1OO5B-Lrnng/socket-programming">socket-programming</a></td><td>7-1~-3 Networkbasics, TCPServer</td><td>2026-11-23</td></tr>
-  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/llm-langchain-apps">llm-langchain-apps</a></td><td>~ 6. Multimodal &amp; LLM AI utilize</td><td>2026-10-07</td></tr>
+  <tr><th width="300">Repository</th><th width="600">핵심 개념</th></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/js-basics">js-basics</a></td><td>함수와 콜백, 객체, 배열 메서드, DOM 이벤트, 비동기</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/html-css">html-css</a></td><td>시맨틱 태그, 폼, 선택자, 박스 모델, flex, 애니메이션</td></tr>
+  <tr><td>(...)</td><td>파일 업로드, 캐싱, 배포</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/concurrency-async">concurrency-async</a></td><td>스레드, Lock, GIL, 스레드 풀, 생산자-소비자 큐, asyncio</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/web-authentication">web-authentication</a></td><td>해시, Basic 인증, JWT, refresh token, 세션</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/orm-sqlalchemy">orm-sqlalchemy</a></td><td>SQLAlchemy 모델, 세션과 commit, 의존성 주입, CRUD</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/fastapi-mysql-crud">fastapi-mysql-crud</a></td><td>pymysql, CRUD API 설계, 계층 분리, 템플릿과 fetch 화면</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/fastapi-basics">fastapi-basics</a></td><td>라우팅, HTTP 메서드, Pydantic 검증, 응답 모델</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/socket-programming">socket-programming</a></td><td>TCP와 UDP, 소켓, 프로토콜 설계, 다중 클라이언트</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/python-oop">python-oop</a></td><td>클래스, 접근 제어, 구성(has-a), 상속, 다형성</td></tr>
+  <tr><td><a href="https://github.com/Y1OO5B-Lrnng/llm-langchain-apps">llm-langchain-apps</a></td><td>프롬프트, LCEL, Tool Calling, RAG, 멀티모달 RAG</td></tr>
 </table>
 
 
