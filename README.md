@@ -5,7 +5,7 @@
 
 
 <table>
-  <tr><th width="300">Repository</th><th width="400">HYUNDAI AI Insight Campus</th><th width="200">Start Date</th></tr>
+  <tr><th width="300">Repository</th><th width="400">Course</th><th width="200">Start Date</th></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/js-basics">js-basics</a></td><td>8-3~-4 DOM, Javascript</td><td>2026-12-14</td></tr>
   <tr><td><a href="https://github.com/Y1OO5B-Lrnng/html-css">html-css</a></td><td>8-1~-2 HTML, CSS</td><td>2026-12-09</td></tr>
   <tr><td>(...)</td><td>7-3-3 -4~-6 fileUpload, caching, deploy</td><td></td></tr>
